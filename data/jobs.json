@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-11T01:58:41Z",
+ "generated_at": "2026-12-11T18:00:23Z",
  "last_runs": {
   "Adzuna": "2026-10-29T09:36:53Z",
   "Adzuna new-role check": "2026-12-09T05:36:45Z",
-  "Adzuna full sweep": "2026-12-11T01:58:41Z",
-  "Jooble": "2026-12-11T01:58:41Z",
-  "Careers: HSO": "2026-12-11T01:58:41Z",
-  "Careers: 4PS": "2026-12-11T01:58:41Z",
-  "Careers: Xylos": "2026-12-11T01:58:41Z",
-  "Careers: Wortell": "2026-12-11T01:58:41Z",
-  "Careers: Conclusion": "2026-12-11T01:58:41Z",
-  "Careers: Centric": "2026-12-11T01:58:41Z",
-  "Careers: E-mergo": "2026-12-11T01:58:41Z",
-  "Careers: Baker Tilly": "2026-12-11T01:58:41Z",
-  "Careers: Macaw": "2026-12-11T01:58:41Z",
-  "Careers: Sana Commerce": "2026-12-11T01:58:41Z",
-  "Careers: Everience": "2026-12-11T01:58:41Z",
-  "Careers: Redcare Pharmacy": "2026-12-11T01:58:41Z",
+  "Adzuna full sweep": "2026-12-11T18:00:23Z",
+  "Jooble": "2026-12-11T18:00:23Z",
+  "Careers: HSO": "2026-12-11T18:00:23Z",
+  "Careers: 4PS": "2026-12-11T18:00:23Z",
+  "Careers: Xylos": "2026-12-11T18:00:23Z",
+  "Careers: Wortell": "2026-12-11T18:00:23Z",
+  "Careers: Conclusion": "2026-12-11T18:00:23Z",
+  "Careers: Centric": "2026-12-11T18:00:23Z",
+  "Careers: E-mergo": "2026-12-11T18:00:23Z",
+  "Careers: Baker Tilly": "2026-12-11T18:00:23Z",
+  "Careers: Macaw": "2026-12-11T18:00:23Z",
+  "Careers: Sana Commerce": "2026-12-11T18:00:23Z",
+  "Careers: Everience": "2026-12-11T18:00:23Z",
+  "Careers: Redcare Pharmacy": "2026-12-11T18:00:23Z",
   "Careerjet": "2026-10-29T10:34:44Z"
  },
  "source_stats": {
@@ -25,8 +25,8 @@
    "at": "2026-10-29T09:36:53Z"
   },
   "Adzuna full sweep": {
-   "matched": 196,
-   "at": "2026-12-11T01:58:41Z",
+   "matched": 37,
+   "at": "2026-12-11T18:00:23Z",
    "complete": false
   },
   "Adzuna new-role check": {
@@ -34,68 +34,68 @@
    "at": "2026-12-09T05:36:45Z"
   },
   "Jooble": {
-   "matched": 165,
-   "at": "2026-12-11T01:58:41Z",
+   "matched": 170,
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: HSO": {
    "matched": 39,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: 4PS": {
    "matched": 10,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Xylos": {
    "matched": 1,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Wortell": {
    "matched": 0,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Conclusion": {
    "matched": 0,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Centric": {
    "matched": 0,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: E-mergo": {
    "matched": 1,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Baker Tilly": {
    "matched": 0,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Macaw": {
    "matched": 0,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Sana Commerce": {
    "matched": 0,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Everience": {
    "matched": 0,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careers: Redcare Pharmacy": {
    "matched": 0,
-   "at": "2026-12-11T01:58:41Z",
+   "at": "2026-12-11T18:00:23Z",
    "complete": true
   },
   "Careerjet": {
@@ -105,6 +105,36 @@
   }
  },
  "jobs": [
+  {
+   "id": "634dd1b81dc8",
+   "key": "eindhovenuniversityoftechnology|microsoftdynamicsconsultantcommunicationcrm|NL",
+   "company": "Eindhoven University of Technology",
+   "title": "Microsoft Dynamics Consultant – Communication & CRM",
+   "url": "https://www.adzuna.nl/details/5999977859?utm_medium=api&utm_source=532caebe",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "posted_at": "2026-12-11T18:22:07Z",
+   "products": [
+    "CE"
+   ],
+   "role": "Functional Consultant",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "Services Societal challenges demand new knowledge. It is the task of the TU/e to develop this knowledge by adapting and changing research and education. At Library and Information Services (LIS) we look ahead, together with our scientists and students, and constantly provide the best possible librar",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
   {
    "id": "3c99d4177285",
    "key": "confidential|functioneelbeheerdermicrosoftdynamics365businesscentralkaagfornetherlandresidentonly|NL",
@@ -189,7 +219,7 @@
    ],
    "snippet": "p Hey Power Platform-expert! Ben jij klaar voor de volgende stap in je carrière? Wil je niet alleen apps bouwen, maar écht impact maken met innovatieve oplossingen? Dan moet je bij Tacstone zijn! Ons Power Platform-team groeit hard en daarom zoeken we een gedreven developer die mee wil werken aan on",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0
@@ -406,6 +436,36 @@
    }
   },
   {
+   "id": "a419eccd2968",
+   "key": "amoriabond|seniormicrosoftdynamics365developer|NL",
+   "company": "Amoria Bond",
+   "title": "Senior Microsoft Dynamics 365 Developer",
+   "url": "https://www.adzuna.nl/land/ad/5997633657?se=VgpCzoz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=DE32664D90B16A47052C077311CE8E14D6090A66",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T12:43:43Z",
+   "products": [
+    "D365 general"
+   ],
+   "role": "Developer",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "pbLocation: /b Amsterdam, Netherlands (remote possible; candidate must reside in the Netherlands) /ppbHours: /b 23–40 hours per week /ppbLanguage: /b Dutch and English, professional proficiency /ppbCV: /b Maximum 4 pages; English accepted /ppbMotivation: /b Mandatory /ppThe assignment focuses on des",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
    "id": "afe3673da609",
    "key": "cz|solutionarchitect45547480permaand|NL",
    "company": "CZ",
@@ -429,7 +489,97 @@
    ],
    "snippet": "Als Solution Architect Power Platform ben je verantwoordelijk voor het ontwerpen van schaalbare en toekomstbestendige oplossingen binnen het Microsoft Power Platform, Dynamics 365 en Azure. Je vertaalt businessbehoeften naar architectuurkeuzes en borgt kwaliteit.",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
+   "id": "e793f3fa88c8",
+   "key": "r2global|powerplatformconsultantautonomygrowthopportunity|NL",
+   "company": "R2 Global",
+   "title": "Power Platform Consultant | Autonomy & Growth Opportunity",
+   "url": "https://www.adzuna.nl/land/ad/5997568619?se=VgpCzoz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=DF04160FDC3AD90BE27465B0B29CDB31FA8467DD",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T12:25:28Z",
+   "products": [
+    "Power Platform"
+   ],
+   "role": "Functional Consultant",
+   "contract": "Unspecified",
+   "agency": true,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "pR2 Global is hiring a Power Platform Consultant in Aalsmeer to design, implement and support Power Platform solutions for diverse clients. You will work with stakeholders to translate business needs into practical Power Apps, Power Automate, and Dataverse solutions, and you will help implement AI c",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
+   "id": "2c1c1d4cfe76",
+   "key": "dcengineers|seniorapplicatiebeheerdervoormspowerplatform38uw|NL",
+   "company": "DC Engineers",
+   "title": "Senior Applicatiebeheerder voor MS Power Platform (2FTE) 38u/w",
+   "url": "https://www.adzuna.nl/land/ad/5997557856?se=VgpCzoz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=AE22EAAC400B1A358BA403292ECDDC1D26ADC3D1",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T12:23:31Z",
+   "products": [
+    "Power Platform"
+   ],
+   "role": "Support / Admin",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "pStandplaats: AMSTERDAMbr/Duur: - br/Optie tot verlenging: Jabr/Reageren voor: /ppAls Senior Applicatiebeheerder Microsoft Power Platform - RUN Governance maak je deel uit van het Power Platform-team binnen UWV. Het team is end-to-end verantwoordelijk voor het stabiel, veilig, beheersbaar en toekoms",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
+   "id": "9f3a282977fb",
+   "key": "uwv|dynamics365ceengineer|NL",
+   "company": "UWV",
+   "title": "Dynamics 365 CE Engineer",
+   "url": "https://www.adzuna.nl/land/ad/5997543228?se=VgpCzoz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=1403FB0598F99EAD578BC7F12EB752C1C73A2665",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T12:19:37Z",
+   "products": [
+    "CE"
+   ],
+   "role": "Developer",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "pUWV zet Dynamics 365 CE in voor kritische processen rondom werk en inkomen. Als Dynamics 365 CE Engineer ben je verantwoordelijk voor het ontwerpen, configureren, implementeren en onderhouden van onze Dynamics 365 Customer Engagement (CE) omgeving. Je werkt nauw samen met functioneel beheerders, on",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0
@@ -459,7 +609,7 @@
    ],
    "snippet": "...365-omgeving, met focus op SharePoint, Teams en OneDrive, en helpt het intranet verder uitbouwen. Je ontwikkelt toepassingen met Power Apps om interne processen te digitaliseren en gebruiksvriendelijke oplossingen op maat te creëren. Je automatiseert repetitieve taken...",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -489,7 +639,7 @@
    ],
    "snippet": "...SharePoint, Teams en OneDrive. Ook het intranet valt onder jouw verantwoordelijkheid. Je ontwikkelt gebruiksvriendelijke toepassingen met Power Apps en digitaliseert zo verschillende interne bedrijfsprocessen. Je bouwt geautomatiseerde workflows met Power Automate en gaat...",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -519,7 +669,7 @@
    ],
    "snippet": "...bedrijfsprocessen vertalen naar slimme ERP-oplossingen en mee bouwen aan een vernieuwd applicatielandschap? Als Business Analyst Dynamics 365 Finance & Operations werk je in een intern IT-team aan de vernieuwing en het dagelijks beheer van het ERP-landschap. Je richt je...",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -549,10 +699,191 @@
    ],
    "snippet": "...Jobomschrijving Ben jij een ervaren Business Systems Analyst of Functional Consultant met een sterke kennis van Microsoft Dynamics 365 Business Central? Voor een internationale industriële organisatie in Antwerpen zoeken we een ERP-specialist die bedrijfsprocessen...",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
+   }
+  },
+  {
+   "id": "65c5098ed3ff",
+   "key": "trovasolutions|dynamicscrmfunctionalconsultantclientfocuseddutch|NL",
+   "company": "TROVA SOLUTIONS",
+   "title": "Dynamics CRM Functional Consultant - Client-Focused, Dutch",
+   "url": "https://www.adzuna.nl/land/ad/5997521884?se=TjUtxYz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=27444665940F15AD4AFF5D1DC47BB6AC45EA1CF9",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T12:14:59Z",
+   "products": [
+    "CE"
+   ],
+   "role": "Functional Consultant",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "pTROVA SOLUTIONS in the Randstad region of the Netherlands is seeking a CRM functional consultant to start early 2027. The role focuses on shaping CRM solutions for clients, gathering requirements and guiding workshops from project kickoff. /ppYou will translate business needs into CRM specification",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
+   "id": "cc04f92ee3da",
+   "key": "elevationpartners|powerplatformconsultant|NL",
+   "company": "Elevation Partners",
+   "title": "Power Platform Consultant",
+   "url": "https://www.adzuna.nl/land/ad/5997486092?se=VgpCzoz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=F81849D58DA2B88390D8349353C60C4EF40011DC",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T12:05:43Z",
+   "products": [
+    "Power Platform"
+   ],
+   "role": "Functional Consultant",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "h3Over de functie /h3Als in-house Power Platform Consultant werk je aan de verdere ontwikkeling van een centraal bedrijfsplatform dat door meerdere organisaties wordt gebruikt. Je houdt je voornamelijk bezig met het vertalen van wensen en vraagstukken vanuit de business naar praktische oplossingen b",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
+   "id": "1df4b02fd18a",
+   "key": "axplain|productownermicrosoftdynamics365cepowerapps|NL",
+   "company": "Axplain",
+   "title": "Product Owner – Microsoft Dynamics 365 CE & Power Apps",
+   "url": "https://www.adzuna.nl/land/ad/5997485541?se=VgpCzoz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=53F41A9076149DF1C79A0CEA3601180958EB9F2D",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T12:05:37Z",
+   "products": [
+    "CE",
+    "Power Platform"
+   ],
+   "role": "Project / Delivery",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "p Binnen de organisatie van onze opdrachtgever staat het leveren van maatschappelijke meerwaarde centraal. Er wordt gewerkt volgens heldere agile-principes en de Rockefeller Habits, waarbij de RD-afdeling specifiek gebruikmaakt van Scrumban. De besluitvorming is transparant en gestoeld op eigenaarsc",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
+   "id": "5923df8eed67",
+   "key": "cegeka|cepowerplatformdeveloper|NL",
+   "company": "Cegeka",
+   "title": "CE / Power Platform Developer (Copilot Studio & Azure)",
+   "url": "https://www.adzuna.nl/land/ad/5997454683?se=VgpCzoz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=EF6D56CFCF406869DE713E65F291FB940FF6CCDB",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T11:57:26Z",
+   "products": [
+    "Power Platform"
+   ],
+   "role": "Developer",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "pBouw mee aan AI-gedreven oplossingen met Copilot, Agents en Azure bij Cegeka. De wereld van softwareontwikkeling verandert razendsnel. Bij Cegeka Business Solutions bouwen we niet alleen applicaties, maar oplossingen rondom Dynamics 365 Customer Engagement, uitgebreid met Power Platform, Copilot, A",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
+   "id": "6aebe97403c1",
+   "key": "trovasolutions|dynamicscrmconsultant|NL",
+   "company": "TROVA SOLUTIONS",
+   "title": "Dynamics CRM Consultant",
+   "url": "https://www.adzuna.nl/land/ad/5997454397?se=TjUtxYz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=E3D9C9160283E9FC8F2E7FF3D70100C405311F3D",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T11:57:23Z",
+   "products": [
+    "CE"
+   ],
+   "role": "Functional Consultant",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "pOur client is looking for a CRM functional consultant to join their team from the start of 2027, and are wanting to bring people on as soon as possible. /ph3Responsibilities /h3ulliGather business requirements and run client workshops. /liliTranslate business needs into functional CRM specification",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
+   }
+  },
+  {
+   "id": "cdf849170f62",
+   "key": "blackpenrecruitment|dynamics365ceconsultant1|NL",
+   "company": "Black Pen Recruitment",
+   "title": "Dynamics 365 CE Consultant 1",
+   "url": "https://www.adzuna.nl/land/ad/5997417503?se=TjUtxYz18RGH_rk2gRrtFA&utm_medium=api&utm_source=532caebe&v=0CCBDCAA892F3C3885633899E4C5579EAA74B108",
+   "location": "Nederland",
+   "country": "NL",
+   "posted_at": "2026-12-10T11:48:39Z",
+   "products": [
+    "CE"
+   ],
+   "role": "Functional Consultant",
+   "contract": "Unspecified",
+   "agency": true,
+   "direct": false,
+   "sources": [
+    "Adzuna"
+   ],
+   "origins": [
+    "adzuna"
+   ],
+   "snippet": "h3Dynamics 365 CE Consultant 1 (Relocate to Malta/Big 4) /h3pAmsterdam, North Holland, Netherlands /ppJob Openings Dynamics 365 CE Consultant 1 (Relocate to Malta/Big 4) /ph3About the job Dynamics 365 CE Consultant 1 (Relocate to Malta/Big 4) /h3pOur client’s Microsoft Business Solutions team is a M",
+   "first_seen": "2026-12-11T18:00:23Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0
    }
   },
   {
@@ -609,7 +940,7 @@
    ],
    "snippet": "...SharePoint & Power Platform Developer (M/F/X) Tasks Act as the point of contact for customers and internal teams on all development activities related to SharePoint Online solutions Design, develop, and maintain custom SharePoint components using SPFx, JavaScript...",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -639,7 +970,7 @@
    ],
    "snippet": "...nodig hebben, vertaalt dat naar een werkbare oplossing in Microsoft Dynamics en het Power Platform, en zorgt dat die oplossing ook echt... ...tegelijk in de hand. Je hebt ervaring met Microsoft Dynamics 365: configuratie, testen en workshops met gebruikers. Je hebt een...",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -699,7 +1030,7 @@
    ],
    "snippet": "...Taken en verantwoordelijkheden Voor een organisatie in de kansspelsector zoeken we een MS Dynamics 365 DevOps Engineer met ervaring met mobiele applicaties. In deze rol werk je aan de technische architectuur, ontwikkeling en integratie van MS Dynamics 365-oplossingen...",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -729,7 +1060,7 @@
    ],
    "snippet": "...Taken en verantwoordelijkheden Namens een speler binnen de kansspelsector zijn wij op zoek naar een MS Dynamics 365 DevOps Engineer die ervaring meebrengt met mobiele apps. Binnen deze functie richt je je op de technische architectuur, integratie en realisatie van...",
    "first_seen": "2026-12-11T01:58:41Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -761,7 +1092,7 @@
    ],
    "snippet": "Vacatureomschrijving Ben jij een ervaren Microsoft Dynamics 365 Business Central specialist die graag samenwerkt in een internationale omgeving van implementatie tot beheer en doorontwikkeling? Dit is jouw droombaan! Als Microsoft Dynamics 365 Business Central Application Expert speel je een belangr",
    "first_seen": "2026-12-08T20:49:05Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
@@ -792,7 +1123,7 @@
    ],
    "snippet": "Werk jij momenteel als applicatiebeheerder met Microsoft Dynamics 365 Business Central en heb je weleens nagedacht over een overstap naar consultancy? Heb je ervaring met het zelfstandig inrichten van BC modules en het uitvoeren van implementaties? Dan is dit wellicht een...",
    "first_seen": "2026-12-09T19:26:14Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -822,7 +1153,7 @@
    ],
    "snippet": "Voor mijn klant, een innovatieve Microsoft IT-dienstverlener in Dordrecht, zoek ik een senior Business Central consultant met Microsoft Business Central-kennis. Ben je applicatiebeheerder van Business Central en zoek je de overstap als consultant? Dan ben je ook welkom...",
    "first_seen": "2026-12-09T19:26:14Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -852,7 +1183,7 @@
    ],
    "snippet": "...Je bent het steunpilaar van Microsoft Dynamics 365 Business Central en LS Retail, de systemen waar duizenden dagelijkse transacties doorheen lopen. Je behandelt gebruikersvragen, lost verstoringen op en zorgt ervoor dat collega's kunnen vertrouwen op de applicaties waarmee...",
    "first_seen": "2026-12-08T08:08:11Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -884,7 +1215,7 @@
    ],
    "snippet": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Power Automate Developer & Integration Support Specialist based in Netherlands. We are seeking an experienced Power Automate Developer & Integration Support Specialist ",
    "first_seen": "2026-12-08T20:49:05Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
@@ -915,7 +1246,7 @@
    ],
    "snippet": "...Je bent het eerste aanspreekpunt voor collega's op het Nederlandse hoofdkantoor als het om Dynamics 365 gaat. Je leidt meerdere implementations tegelijk, optimaliseert bedrijfsprocessen en zorgt dat iedereen weet hoe het systeem werkt. Van procesmodellering tot go-live...",
    "first_seen": "2026-12-08T20:49:05Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -945,7 +1276,7 @@
    ],
    "snippet": "...Microsoft Dynamics 365 is de ruggengraat van de commerciële en operationele processen. Jij bent de schakel tussen gebruikers, IT-specialisten en externe leveranciers die ervoor zorgt dat deze omgeving soepel draait. Je pakt incidenten aan, vertaalt gebruikersbehoeften...",
    "first_seen": "2026-12-08T20:49:05Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -975,7 +1306,7 @@
    ],
    "snippet": ".... Je vertaalt businesswensen naar veilige, schaalbare Microsoft 365 -oplossingen en houdt de boel toekomstbestendig. Functie-eisen... ...Power Platform - Ervaring met Microsoft 365, integraties zoals Dynamics 365 of BI, en ITIL of ITSM Arbeidsvoorwaarden - Salaris tussen...",
    "first_seen": "2026-12-08T20:49:05Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -1096,10 +1427,11 @@
    "snippet": "...bank in amsterdam Beschrijving functie Smart Workspace (SWS) is de digitale werkomgeving binnen DNB, gebaseerd op Microsoft 365 (M365). Met deze veilige, moderne en gebruiksvriendelijke werkomgeving zorgen wij ervoor dat de DNBmedewerker optimaal zijn of haar...",
    "first_seen": "2026-12-06T00:55:28Z",
    "last_seen": "2026-12-09T19:26:14Z",
-   "status": "open",
+   "status": "closed",
    "miss": {
-    "jooble:NL": 2
-   }
+    "jooble:NL": 3
+   },
+   "closed_at": "2026-12-11T18:00:23Z"
   },
   {
    "id": "d32a3dcdf17c",
@@ -1125,10 +1457,10 @@
    ],
    "snippet": "...supporting business-critical applications or integration processes. ~ Strong knowledge of Microsoft Power Automate and the Microsoft 365 ecosystem. ~ Experience with SharePoint, Excel and automated data processing. ~ Understanding of system integrations, data...",
    "first_seen": "2026-12-06T00:55:28Z",
-   "last_seen": "2026-12-09T19:26:14Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
-    "jooble:BE": 1
+    "jooble:BE": 0
    }
   },
   {
@@ -1155,40 +1487,10 @@
    ],
    "snippet": "...design workshops through to production and governance. You will also design the architecture linking Power Platform with Microsoft 365, Dynamics 365 and Azure systems. Skills: Microsoft Copilot Studio, Power Platform, Power Apps, Power Automate, Dataverse, AI Builder,...",
    "first_seen": "2026-12-05T18:56:56Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
-   }
-  },
-  {
-   "id": "b3ee4dfdde79",
-   "key": "emphire|crmconsultantdynamics365|BE",
-   "company": "EmpHire",
-   "title": "CRM Consultant - Dynamics 365",
-   "url": "https://www.adzuna.be/details/5990364201?utm_medium=api&utm_source=532caebe",
-   "location": "Brussel, Brussel Hoofdstad",
-   "country": "BE",
-   "posted_at": "2026-12-05T04:33:19Z",
-   "products": [
-    "CE"
-   ],
-   "role": "Functional Consultant",
-   "contract": "Unspecified",
-   "agency": false,
-   "direct": false,
-   "sources": [
-    "Adzuna"
-   ],
-   "origins": [
-    "adzuna"
-   ],
-   "snippet": "We are seeking a talented Dynamics 365 CRM Consultant to join our Brussels-based team. You will work closely with clients to understand their customer engagement needs, design and implement Dynamics 365 CRM solutions, and ensure smooth adoption of the platform. This role combines functional expertis",
-   "first_seen": "2026-12-05T10:35:04Z",
-   "last_seen": "2026-12-11T01:58:41Z",
-   "status": "open",
-   "miss": {
-    "adzuna": 0
    }
   },
   {
@@ -1215,10 +1517,43 @@
    ],
    "snippet": "...Krijg jij energie van het verbeteren van processen, het oplossen van complexe vraagstukken en het optimaal benutten van Microsoft Dynamics 365 ? Dan hebben wij een mooie uitdaging voor jou. Bij Rotom Group zijn we volop bezig met de verdere professionalisering en...",
    "first_seen": "2026-12-05T02:03:18Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
+   }
+  },
+  {
+   "id": "b3ee4dfdde79",
+   "key": "emphire|crmconsultantdynamics365|BE",
+   "company": "EmpHire",
+   "title": "CRM Consultant - Dynamics 365",
+   "url": "https://www.adzuna.be/details/5990364201?utm_medium=api&utm_source=532caebe",
+   "location": "Brussel, Brussel Hoofdstad",
+   "country": "BE",
+   "posted_at": "2026-12-04T00:00:00Z",
+   "products": [
+    "CE"
+   ],
+   "role": "Functional Consultant",
+   "contract": "Unspecified",
+   "agency": false,
+   "direct": false,
+   "sources": [
+    "Adzuna",
+    "Jooble"
+   ],
+   "origins": [
+    "adzuna",
+    "jooble:BE"
+   ],
+   "snippet": "We are seeking a talented Dynamics 365 CRM Consultant to join our Brussels-based team. You will work closely with clients to understand their customer engagement needs, design and implement Dynamics 365 CRM solutions, and ensure smooth adoption of the platform. This role combines functional expertis",
+   "first_seen": "2026-12-05T10:35:04Z",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
+   "miss": {
+    "adzuna": 0,
+    "jooble:BE": 0
    }
   },
   {
@@ -1251,7 +1586,7 @@
    "status": "open",
    "miss": {
     "adzuna": 0,
-    "jooble:BE": 0
+    "jooble:BE": 1
    }
   },
   {
@@ -1278,7 +1613,7 @@
    ],
    "snippet": "...Bij Avanade help je organisaties die complexiteit om te zetten in een supply chain die beter werkt. Als Senior Consultant Dynamics 365 Supply Chain Management combineer je kennis van supply chain-processen met Microsoft-technologie. Je kijkt verder dan individuele...",
    "first_seen": "2026-12-05T18:56:56Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -1308,7 +1643,7 @@
    ],
    "snippet": "...automation en AI de mogelijkheden binnen het Finance-domein. Bij Avanade werk je midden in die ontwikkeling. Als Senior Consultant Dynamics 365 Finance help je organisaties hun financiële processen te moderniseren met Microsoft-technologie. Je combineert kennis van...",
    "first_seen": "2026-12-05T18:56:56Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -1343,7 +1678,7 @@
    "last_seen": "2026-12-10T08:33:47Z",
    "status": "open",
    "miss": {
-    "jooble:NL": 3,
+    "jooble:NL": 4,
     "adzuna": 0
    }
   },
@@ -1373,7 +1708,7 @@
    ],
    "snippet": "Uw rol Als Power Platform Expert speel je binnen het IT-infrastructuurteam een duidelijke rol: IT-diensten verenigen en moderniseren zodat alle afdelingen profiteren van een consistente, up-to-date IT-omgeving zonder dat elk project of team deze onderliggende componenten onafhankelijk dienen te behe",
    "first_seen": "2026-12-04T19:25:18Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
@@ -1501,7 +1836,7 @@
    "last_seen": "2026-12-11T01:58:41Z",
    "status": "open",
    "miss": {
-    "jooble:BE": 0,
+    "jooble:BE": 1,
     "adzuna": 0
    }
   },
@@ -1534,7 +1869,7 @@
    "last_seen": "2026-12-10T08:33:47Z",
    "status": "open",
    "miss": {
-    "jooble:BE": 1,
+    "jooble:BE": 2,
     "adzuna": 0
    }
   },
@@ -1659,7 +1994,7 @@
    "last_seen": "2026-12-11T01:58:41Z",
    "status": "open",
    "miss": {
-    "jooble:NL": 4,
+    "jooble:NL": 5,
     "adzuna": 0
    },
    "closed_at": null,
@@ -1692,12 +2027,12 @@
    "snippet": "Onze klant is een sterk groeiend familiebedrijf binnen de wereld van slimme en duurzame infrastructuren. Met hun expertise in onder meer energie, water en telecom bouwen zij dagelijks aan de steden van morgen. Als ondersteunende dienst in regio Beringen houdt het IT-team deze vitale netwerken draaie",
    "first_seen": "2026-12-01T23:04:48Z",
    "last_seen": "2026-12-09T05:36:45Z",
-   "status": "open",
+   "status": "closed",
    "miss": {
     "adzuna": 7,
-    "jooble:BE": 2
+    "jooble:BE": 3
    },
-   "closed_at": null,
+   "closed_at": "2026-12-11T18:00:23Z",
    "relisted": true
   },
   {
@@ -1819,7 +2154,7 @@
    ],
    "snippet": "...Als Projectleider Business Central ben je degene die aan het stuur zit bij het digitaliseren van een organisatie met een nieuw ERP-pakket en bijpassende apps, de scope bewaakt, flexibel is en communiceert op meerdere niveaus met klanten. Heb je hier al enige ervaring...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -1855,7 +2190,7 @@
    "status": "open",
    "miss": {
     "adzuna": 0,
-    "jooble:NL": 0
+    "jooble:NL": 1
    }
   },
   {
@@ -5178,7 +5513,7 @@
    "last_seen": "2026-12-11T01:58:41Z",
    "status": "open",
    "miss": {
-    "jooble:NL": 4,
+    "jooble:NL": 5,
     "adzuna": 0
    },
    "closed_at": null,
@@ -6409,23 +6744,27 @@
     "Power Platform"
    ],
    "role": "Functional Consultant",
-   "contract": "Unspecified",
+   "contract": "Perm",
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "...organisatie is jong en dynamisch, waardoor jouw ontwikkeling en carrière actief wordt gestimuleerd. /ppbVerantwoordelijkheden /b /ppAls Power Platform Consultant focus jij je op business process automation. Je vertaalt bedrijfsbehoeften naar praktische...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "83ec9c2a0671",
@@ -6506,19 +6845,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "pOGD ict-diensten zoekt een Microsoft Power Platform Consultant in Utrecht. In deze rol help je klanten bij het ontwerpen, ontwikkelen en implementeren van oplossingen binnen het Microsoft Power Platform. Je werkt samen met verschillende afdelingen om de beste oplossingen...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "6bd8f7a0ddd7",
@@ -6692,19 +7035,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "ppBij Capgemini krijg je de kans om als Power Platform Architect te werken in een nieuwe, snelgroeiende subafdeling binnen het Microsoft cluster. Je komt terecht in een omgeving die voelt als een startup, met veel ruimte voor ondernemerschap, invloed en het neerzetten...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "22553f8daca4",
@@ -6972,19 +7319,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "padesso Nederland zoekt een Power Platform Consultant die AI praktisch inzet en oplossingen ontwerpt met Power Apps, Power Automate, Dataverse en Copilot Studio. Je werkt tussen business en technologie en zet AI effectief in bij automatisering en gebruikersinteractie....",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "9eaf1fabddc6",
@@ -7190,19 +7541,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "...klanten echt nodig hebben. Je verbindt techniek met praktische processen en helpt organisaties automatiseren en integreren rondom Business Central. /ppJe bouwt Power Apps, gebruikt Power Automate en koppelt alles via Dataverse en API’s. Ruime opties voor ontwikkeling,...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "908d8faa9c46",
@@ -7470,19 +7825,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "pCegeka in 's-Hertogenbosch zoekt een Power Platform Copilot Consultant die organisaties helpt slimmer te werken met Microsoft technologieën zoals Power Apps en Power Automate. In deze functie speel je een sleutelrol bij het analyseren van bedrijfsprocessen en het ontwerpen...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "a6d3fb64b318",
@@ -7532,19 +7891,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "pVoor uitbreiding van ons team zijn wij op zoek naar een Technisch Consultant Dynamics CRM voor vast dienstverband. De Technisch Consultant bezit zowel technische als functionele kennis van Dynamics CRM (xRM Framework) en van Microsoft ontwikkelingstechnologieën en -omgevingen...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "c9680fc9d0a7",
@@ -7625,19 +7988,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "ppHelp organisaties slimmer werken met Microsoft Power Platform, Power Apps, Copilot en agentic AI. /p pDe manier waarop organisaties hun werk ondersteunen en automatiseren blijft zich ontwikkelen. Met het Microsoft Power Platform realiseren we oplossingen zoals Power...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "04298fd3d7dd",
@@ -7812,19 +8179,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "...Microsoft Power Platform Copilot consultant /h3pFull-time ‘s-Hertogenbosch /ppbWho we are. /b /ppDynamics4Business provides Microsoft Dynamics 365 Business Central solutions for trading and service companies. From our farm office in ’s-Hertogenbosch and branches in Deventer...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "191bf1f78947",
@@ -7843,19 +8214,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "pOverse zoekt een Power Platform Consultant die meedenkt over ontwerpen, bouwen en optimaliseren van apps en portals. Geen dag is hetzelfde: van een nieuwe Power App voor een opdrachtgever tot analyse en optimalisatie van bestaande processen. /ppJe vertaalt klantwensen...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "a7c0d7340fdd",
@@ -7967,19 +8342,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "ppBen jij een ervaren Power Platform Engineer en toe aan een nieuwe stap in je carrière? Of werk jij graag zelfstandig aan uitdagende oplossingen metbPower Apps, Power Automate en Copilot Studio /b? Lijkt het jou leuk om gave projecten op te pakken met een team van hechte...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "ad965dda64ff",
@@ -8277,19 +8656,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "pPLC Banen is op zoek naar een Senior Power Platform Automation Engineer in Den Bosch. Je ontwikkelt Power Apps voor interne processen, maakt geautomatiseerde workflows en bouwt koppelingen binnen het Power Platform. /ppJe draagt bij aan technische reviews, codedocumentatie...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "ef0f4a70a703",
@@ -8525,19 +8908,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "pBraincatch zoekt een Technisch Consultant Dynamics CRM voor vast dienstverband. Je combineert technische en functionele kennis van Dynamics CRM (xRM Framework) met Microsoft ontwikkelomgevingen om klantoplossingen te bouwen. /ppJe werkt nauw samen met klanten en Business...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "5ed94a49e409",
@@ -8680,19 +9067,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "ppbLocatie: /b Hybride - thuis, bij de klant of op kantoor bij EQ Group /ppbOpleidingsniveau: /b 2+ jaar Power Platform + ervaring met Business Central /ppbBen jij die consultant die niet alleen bouwt, maar ook snapt wat er écht nodig is? Iemand die techniek en praktijk...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "3f0c6625b45c",
@@ -10666,19 +11057,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "ph3/ Wat ga je doen? /h3 pAls Microsoft Power Platform Consultant bij OGD help jij onze klanten met het ontwerpen, ontwikkelen en implementeren van oplossingen binnen het Microsoft Power Platform. Je werkt nauw samen met klanten om hun bedrijfsprocessen te optimaliseren...",
    "first_seen": "2026-12-01T04:10:49Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "e433f96316c1",
@@ -10899,7 +11294,7 @@
    "last_seen": "2026-12-10T08:33:47Z",
    "status": "open",
    "miss": {
-    "jooble:NL": 3,
+    "jooble:NL": 4,
     "adzuna": 0
    }
   },
@@ -11051,7 +11446,7 @@
    ],
    "snippet": "...activities through customer workshops, demonstrations, and solution envisioning sessions . ~ Over three years of Microsoft Dynamics 365 Supply Chain Management implementation experience ~ Extensive experience working in core logistical business processes such...",
    "first_seen": "2026-11-27T23:42:57Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -11081,7 +11476,7 @@
    ],
    "snippet": "...a D365 Technical Architect you will play a crucial role in designing, implementing, and managing solutions leveraging Microsoft Dynamics 365 , Power Platform and (Azure) Cloud components. What you will do: Own and evolve technical solution design in partnership...",
    "first_seen": "2026-11-27T23:42:57Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -11143,7 +11538,7 @@
    ],
    "snippet": "AI is vandaag overal, maar oplossingen die veilig, betrouwbaar en schaalbaar in productie draaien, zijn een stuk zeldzamer. Daarom zoeken we een AI Engineer die verder kijkt dan de demo. Iemand met veel #Goesting om te experimenteren, kritisch na te denken en oplossingen te bouwen die ook op lange t",
    "first_seen": "2026-11-27T15:31:50Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:recruitee:xylos": 0
@@ -11207,7 +11602,7 @@
    ],
    "snippet": "...Smals mee aan het portaal van de sociale zekerheid en het eHealth- platform. Grensverleggende projecten zijn ons werkterrein: ****@*****.***,... ...doorstroming van testresultaten naar je huisarts... Als Power Platform Expert speel je binnen het IT-infrastructuurteam een duidelijke...",
    "first_seen": "2026-11-26T14:22:10Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -11245,7 +11640,7 @@
    "status": "open",
    "miss": {
     "adzuna": 0,
-    "jooble:BE": 0
+    "jooble:BE": 1
    }
   },
   {
@@ -11305,7 +11700,7 @@
    ],
    "snippet": "Vacatureomschrijving Je wordt onderdeel van het Microsoft Consulting & Innovation (Platforms) team, dat organisaties helpt versnellen met digitale transformatie binnen het volledige Microsoft-ecosysteem. We combineren technische expertise met domeinkennis om veilige, schaalbare en toekomstbestendige",
    "first_seen": "2026-11-26T04:20:17Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
@@ -11559,7 +11954,7 @@
    ],
    "snippet": "...agents, apps and automated workflows, integrate them with Microsoft 365 and Azure services and help organizations adopt scalable, secure... ...the Power Platform and Copilot Studio with Microsoft 365, Dynamics 365, Azure services and third-party systems. Consulting and governance...",
    "first_seen": "2026-11-25T12:41:21Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -11809,7 +12204,7 @@
    ],
    "snippet": "Role: Lead Consultant/Technology Architect Location: Amsterdam, Netherlands Technology Required: Dynamics 365 Customer Engagement Architect Job Description Senior D365 CE Architect responsible for shaping enterprise-scale CRM solution architecture, leading technical design, governing delivery qualit",
    "first_seen": "2026-11-19T18:10:56Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0
@@ -11904,7 +12299,7 @@
    ],
    "snippet": "...bijzondere jachten, maar werken we ook continu aan de digitale ondersteuning van onze organisatie. Daarom zoeken we een Microsoft Dynamics 365 Business Central Application Manager die gebruikers verder helpt, bedrijfsprocessen begrijpt en ervoor zorgt dat onze...",
    "first_seen": "2026-11-28T07:37:02Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0,
@@ -12036,7 +12431,7 @@
    ],
    "snippet": "Analyse current financial processes and propose optimisations within D365 Finance Design and configure core finance: general ledger (multiple charts of accounts), accounts payable and receivable, fixed assets, and bank and cash management Set up multi-entity structures: intercompany, multiple curren",
    "first_seen": "2026-11-17T19:23:06Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
@@ -12199,7 +12594,7 @@
    "status": "open",
    "miss": {
     "adzuna": 0,
-    "jooble:BE": 13
+    "jooble:BE": 14
    }
   },
   {
@@ -12323,7 +12718,7 @@
    ],
    "snippet": "...sectoren zoals distributie, productie en zorg hun processen slimmer en efficiënter kunnen organiseren? Dan is de rol van Junior Business Central Consultant bij Axians misschien iets voor jou! Jouw rol: Je bent de schakel tussen onze klanten, softwareleveranciers...",
    "first_seen": "2026-11-14T10:11:42Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -12390,7 +12785,7 @@
    "status": "open",
    "miss": {
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -12417,7 +12812,7 @@
    ],
    "snippet": "...Over de functie Als Power Platform Engineer ben je verantwoordelijk voor het ontwikkelen, onderhouden en verbeteren van low-codeapplicaties en automatiseringsoplossingen binnen het Microsoft Power Platform. Je helpt de organisatie om bedrijfsprocessen efficiënter...",
    "first_seen": "2026-11-13T16:12:11Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -12568,7 +12963,7 @@
    ],
    "snippet": "...uitvoeringsorganisaties – bij digitale transformaties en data-gedreven werken, met behulp van genAI/Agentic AI en Microsoft-technologieën zoals Dynamics 365 (o.a. Customer Service en Contact Center), Power Platform en Copilot (Studio). Dit ga je doen Het Technology Application...",
    "first_seen": "2026-11-27T23:42:57Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -12600,7 +12995,7 @@
    ],
    "snippet": "ATC is a global logistics, white-glove, and technical services specialist for data centers. For over 45 years, we’ve helped deliver Europe’s data centers safely, securely, and right the first time. Our work includes specialist IT transport and relocations, as well as full data center commissioning a",
    "first_seen": "2026-11-11T07:06:20Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
@@ -12831,7 +13226,7 @@
    "status": "open",
    "miss": {
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -12888,7 +13283,7 @@
    ],
    "snippet": "...werkgever Let op: Nederlands is de voertaal. Geen vloeiend Nederlands, niet solliciteren. Wil jij werken als partner voor Dynamics 365 -projecten? Ben jij een medior D365 F&O consultant? Heb jij ervaring in finance of supply chain? Vaste baan: Medior D365 F&...",
    "first_seen": "2026-11-08T05:52:26Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -13141,12 +13536,13 @@
    ],
    "snippet": "...Passionate about implementing CRM in the Dynamics 365 ecosystem? Join our team as a Solution Architect and participate in the creation and implementation of innovative Dynamics 365 Customer Engagement solutions to address our customers' business challenges. Come...",
    "first_seen": "2026-11-27T23:42:57Z",
-   "last_seen": "2026-12-09T05:36:45Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 0
    },
-   "closed_at": "2026-12-11T01:58:41Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "71faa002548d",
@@ -13172,7 +13568,7 @@
    ],
    "snippet": "...Summary Passionate about leading ERP transformation programs in complex delivery environments? Join our team as an ERP Dynamics 365 Delivery Lead and help shape, govern, and deliver large-scale ERP engagements that address our clients’ most critical business challenges...",
    "first_seen": "2026-11-28T07:37:02Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -13267,7 +13663,7 @@
    ],
    "snippet": "...Senior Power Platform Consultant Bij Sogeti werk je als Senior Power Platform Consultant in een omgeving waar technologie, samenwerking en innovatie centraal staan. Onze cultuur is informeel, met minimale hiërarchie en veel ruimte voor eigen initiatief. Je maakt deel...",
    "first_seen": "2026-11-05T15:46:35Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -13391,7 +13787,7 @@
    ],
    "snippet": "...Duur: 30-11-2026 - 30-11-2027 Optie tot verlenging: Ja Reageren voor: 03-11-2026 Als Senior Applicatiebeheerder Microsoft Power Platform – RUN & Governance maak je deel uit van het Power Platform-team binnen UWV. Het team is end-to-end verantwoordelijk voor het stabiel...",
    "first_seen": "2026-11-02T19:44:38Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -13457,12 +13853,12 @@
    ],
    "snippet": "Position: Dynamics 365 F&O Finance Lead Consultant Department: Dynamics 365 F&O UO Visa Sponsorship: You must have legal working rights in the country of your residence within the European region. Sponsorship is only available within the Netherlands . About HSO HSO is a global business transformatio",
    "first_seen": "2026-11-02T19:44:38Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -13744,7 +14140,7 @@
    ],
    "snippet": "...verzorgd door ervaren collega’s en zijn afgestemd op jouw kennisniveau en ontwikkelbehoeften. Vacatureomschrijving Als MS Dynamics 365 Developer werk je aan de ontwikkeling, configuratie en implementatie van Dynamics 365- en Power Platform-oplossingen voor onze...",
    "first_seen": "2026-10-29T21:23:58Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0,
@@ -13861,19 +14257,23 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "...Alexander beantwoordt ze graag. Je bereikt hem via ****@*****.*** of 06 16 10 06 18 Dit ga je doen Als Power Platform Consultant word je onderdeel van ons Customer Success Team binnen de CE business line. Vanuit dit team werken we voor bestaande...",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-04T10:13:47Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-05T10:35:04Z"
+   "closed_at": null,
+   "relisted": true
   },
   {
    "id": "3f50836481c3",
@@ -14026,7 +14426,7 @@
    ],
    "snippet": "...Jouw rol Als Power Platform Consultant ben je vanaf het begin betrokken bij projecten. Je verdiept je in bedrijfsprocessen, helpt organisaties hun vraag te concretiseren, vertaalt behoeften naar een passende oplossing én realiseert deze zelfstandig of samen met je collega...",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -14153,7 +14553,7 @@
    ],
    "snippet": "Vacatureomschrijving Als Microsoft Power Platform Engineer binnen het team van Netcompany werk je aan het beheer, onderhoud en de doorontwikkeling van oplossingen die dagelijks door meerdere gebruikers worden gebruikt. Je helpt ervoor te zorgen dat Power Platform-omgevingen betrouwbaar, veilig en to",
    "first_seen": "2026-10-29T09:35:59Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "origins": [
     "adzuna",
@@ -14188,7 +14588,7 @@
    ],
    "snippet": "Microsoft Dynamics 365 Business Central, DE ERP-oplossing voor KMO’s, is een van de sterkst groeiende producten binnen het Microsoft portfolio. Bijgevolg is ook onze afdeling verantwoordelijk voor de implementatie en service van Business Central, sterk groeiende en in...",
    "first_seen": "2026-10-29T10:45:36Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -14216,7 +14616,7 @@
    ],
    "snippet": "Senior Power Platform Developer (m/v/x), freelance (ZZP or own company), Netherlands Engagement: Day rate contract. Minimum 5 years. Start: November 2026 Location: Hybrid, Amsterdam, Netherlands. Days on site agreed for each assignment. Day rate: EUR 350 a day. Language: English. We are seeking a Se",
    "first_seen": "2026-10-29T09:35:59Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "origins": [
     "adzuna",
@@ -14251,7 +14651,7 @@
    ],
    "snippet": "Dynamics 365 Finance and Operations Technical Consultant (m/v/x), freelance (ZZP or own company), Netherlands Engagement: Day rate contract. Minimum 5 years. Start: November 2026 Location: Hybrid, Amsterdam, Netherlands. Days on site agreed for each assignment. Day rate: EUR 350 a day. Language: Eng",
    "first_seen": "2026-10-29T09:35:59Z",
-   "last_seen": "2026-12-09T19:26:14Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "origins": [
     "adzuna",
@@ -14259,7 +14659,7 @@
    ],
    "miss": {
     "adzuna": 17,
-    "jooble:NL": 2
+    "jooble:NL": 0
    },
    "closed_at": null,
    "relisted": true
@@ -14286,7 +14686,7 @@
    ],
    "snippet": "Power Platform Technical Consultant (m/v/x), freelance (ZZP or own company), Netherlands Engagement: Day rate contract. Minimum 5 years. Start: November 2026 Location: Hybrid, Amsterdam, Netherlands. Days on site agreed for each assignment. Day rate: EUR 350 a day. Language: English. We are seeking ",
    "first_seen": "2026-10-29T09:35:59Z",
-   "last_seen": "2026-12-10T08:33:47Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "origins": [
     "adzuna",
@@ -14294,7 +14694,7 @@
    ],
    "miss": {
     "adzuna": 17,
-    "jooble:NL": 1
+    "jooble:NL": 0
    }
   },
   {
@@ -14319,7 +14719,7 @@
    ],
    "snippet": "Dynamics 365 Finance and Operations Technical Architect (m/v/x), freelance (ZZP or own company), Netherlands Engagement: Day rate contract. Minimum 5 years. Start: November 2026 Location: Hybrid, Amsterdam, Netherlands. Days on site agreed for each assignment. Day rate: EUR 450 a day. Language: Engl",
    "first_seen": "2026-10-29T09:35:59Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "origins": [
     "adzuna",
@@ -14529,7 +14929,7 @@
    ],
    "snippet": "...entreprise investit dans la digitalisation de ses processus comptables et vient notamment de migrer vers Microsoft Dynamics 365 Business Central . Plusieurs automatisations sont actuellement en cours de développement afin de réduire progressivement les tâches d'encodage...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -14557,7 +14957,7 @@
    ],
    "snippet": "Senior Dynamics 365 CE Developer (m/v/x), freelance (ZZP or own company), Netherlands Engagement: Day rate contract. Minimum 5 years. Start: November 2026 Location: Hybrid, Amsterdam, Netherlands. Days on site agreed for each assignment. Day rate: EUR 350 a day. Language: English. We are seeking a S",
    "first_seen": "2026-10-29T09:35:59Z",
-   "last_seen": "2026-12-10T08:33:47Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "origins": [
     "adzuna",
@@ -14565,7 +14965,7 @@
    ],
    "miss": {
     "adzuna": 18,
-    "jooble:NL": 1
+    "jooble:NL": 0
    }
   },
   {
@@ -14598,7 +14998,7 @@
    ],
    "miss": {
     "adzuna": 12,
-    "jooble:NL": 0
+    "jooble:NL": 1
    },
    "closed_at": null,
    "relisted": true
@@ -14669,7 +15069,7 @@
    ],
    "miss": {
     "adzuna": 18,
-    "jooble:NL": 0
+    "jooble:NL": 1
    },
    "closed_at": null,
    "relisted": true
@@ -14697,14 +15097,14 @@
    ],
    "snippet": "Dynamics 365 CE and Power Platform Technical Architect (m/v/x), freelance (ZZP or own company), Netherlands Engagement: Day rate contract. Minimum 5 years. Start: November 2026 Location: Hybrid, Amsterdam, Netherlands. Days on site agreed for each assignment. Day rate: EUR 450 a day. Language: Engli",
    "first_seen": "2026-10-29T09:35:59Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "origins": [
     "adzuna",
     "jooble:NL"
    ],
    "miss": {
-    "adzuna": 18,
+    "adzuna": 0,
     "jooble:NL": 0
    }
   },
@@ -14725,19 +15125,22 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "Passionate about implementing CRM in the Dynamics 365 ecosystem? Join our team as a Solution Developer and participate in the creation and implementation of innovative Dynamics 365 Customer Engagement solutions to address our customers' business challenges.Come join us:...",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z",
+   "closed_at": null,
    "relisted": true
   },
   {
@@ -14863,7 +15266,7 @@
    ],
    "snippet": "...course, the adessi community in Belgium. To strengthen our company growth, we are looking for a Senior Functional Consultant MS Dynamics 365 ERP Your role You will lead end-to-end Dynamics 365 F&O implementations (Finance, Supply Chain Management, and Commerce),...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -14925,7 +15328,7 @@
    ],
    "snippet": "...proposals, preparing demos and presentations, estimating project scopes and convincingly showing the value of Dynamics 365 Finance and Power Platform to prospective customers. You will collaborate with technical teams to ensure Dynamics 365 Finance works seamlessly within...",
    "first_seen": "2026-10-29T10:45:36Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -14950,19 +15353,22 @@
    "agency": false,
    "direct": false,
    "sources": [
-    "Jooble"
+    "Jooble",
+    "Adzuna"
    ],
    "origins": [
-    "jooble:NL"
+    "jooble:NL",
+    "adzuna"
    ],
    "snippet": "...beter mee kunnen werken. Bij Fellowmind werk je precies op dat snijvlak van business, technologie en mens.Als Functioneel Consultant Dynamics 365 CE help je organisaties hun sales- en serviceprocessen naar een hoger niveau te tillen met Microsoft Dynamics 365 Customer...",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "jooble:NL": 3
+    "jooble:NL": 4,
+    "adzuna": 0
    },
-   "closed_at": "2026-12-04T10:13:47Z",
+   "closed_at": null,
    "relisted": true
   },
   {
@@ -14989,7 +15395,7 @@
    ],
    "snippet": "Medior/Senior | Dynamics 365 , .NET, Azure & Power Platform - Overheid, Zorg en Welzijn Functiebeschrijving Ben jij een Microsoft developer of consultant die verder kijkt dan één technologie? Heb je ervaring met Microsoft Dynamics 365 CRM en ligt jouw zwaartepunt bijvoorbeeld...",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -15023,12 +15429,12 @@
    ],
    "snippet": "Functioneel Consultant Dynamics 365 F&O (SCM) - Managed Services Binnen HSO Managed Services ondersteunen we klanten nadat hun Microsoft Dynamics omgeving is geïmplementeerd. We zorgen dat de applicatie goed blijft functioneren én helpen klanten hun processen verder te verbeteren en meer waarde uit ",
    "first_seen": "2026-10-29T10:25:53Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -15119,7 +15525,7 @@
    ],
    "snippet": "About the Opportunity At Alsena, we specialise in connecting experienced IT professionals with leading companies and international organisations. We are currently looking for an experienced Microsoft Power Platform / Dataverse Administrator to join an IT infrastructure project within a European inst",
    "first_seen": "2026-10-29T09:35:59Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "origins": [
     "adzuna",
@@ -15154,7 +15560,7 @@
    ],
    "snippet": "...The Microsoft Dynamics 365 Finance team grew from 11 to 30 people the past 5 years and our aim is to grow even further. This we do by being a true innovator of Dynamics 365 FSCM and by constantly challenging ourselves and our customers in doing more with the latest...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15184,7 +15590,7 @@
    ],
    "snippet": "...walk around with your head in the clouds? Probably not many, but we’re one of them! The cloud is where our delaware Microsoft Dynamics 365 Business Central consultants feel most at home, and rightly so. Nevertheless, we also have our feet planted firmly on the ground...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15214,7 +15620,7 @@
    ],
    "snippet": "...our Managed Services team is where long-term customer partnerships truly come to life. As a Managed Services Consultant for Dynamics 365 Finance, you become the trusted advisor for a portfolio of Dynamics 365 Finance customers . You combine deep functional expertise...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15244,7 +15650,7 @@
    ],
    "snippet": "...Are you passionate about turning customer data into actionable insights? Do you have hands-on experience with Microsoft Dynamics 365 Customer Insights and a solid understanding of marketing processes? At delaware, we’re looking for a Customer Insights Specialist to...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15274,7 +15680,7 @@
    ],
    "snippet": "...You have plenty of experience writing code for CRM solutions , and can prove your coding skills for Microsoft Dynamics 365 Customer Engagement solution. You have the commercial insight to put yourself in the shoes of the customer, understand their reality and...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15305,7 +15711,7 @@
    ],
    "snippet": "...experience in object-oriented programming (X++, Java, .NET, etc.); Have have notions of one or more technologies within the Dynamics 365 ecosystem (FSCM, BC, CE, Navision, AX, Power Platform, etc.); Have a clear understanding of business process concepts coupled...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15335,7 +15741,7 @@
    ],
    "snippet": "...solutions push finance and operations business processes to the next level. Sounds good, right? We also closely follow Microsoft Dynamics 365 evolutions. That’s why we’re an industry-leading Microsoft Solutions Partner for Business Applications (and we wear that badge...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15365,7 +15771,7 @@
    ],
    "snippet": "...You like talking to customers, understanding how their project and service organisations really work, and translating that into a Dynamics 365 solution that actually helps them move forward. You have experience with Microsoft Dynamics 365, ideally in FSCM or Project...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15395,7 +15801,7 @@
    ],
    "snippet": "...out of untangling a customer's supply chain, from procurement to warehousing and logistics, and turning it into a smooth-running Dynamics 365 setup. You read a business situation fast and translate it into solutions that actually work, and you feel just as at home with...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15425,7 +15831,7 @@
    ],
    "snippet": "...walk around with your head in the clouds? Probably not many – but we’re one of them! The cloud is where our delaware Microsoft Business Central consultants feel most at home, and rightly so. Nevertheless, we also have our feet planted firmly on the ground. Do you...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15455,7 +15861,7 @@
    ],
    "snippet": "...You like to design and build technical solutions within Microsoft Business Central and are not afraid to go beyond ERP software customizations. How many companies can you think of where you’re actually encouraged to walk around with your head in the clouds? Probably...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15492,37 +15898,6 @@
    },
    "closed_at": "2026-11-15T08:24:20Z",
    "relisted": true
-  },
-  {
-   "id": "9a756231ddc1",
-   "key": "strukton|mdrsrpowerplatformspecialist|NL",
-   "company": "Strukton Nederland",
-   "title": "Mdr/Sr Power Platform Specialist",
-   "url": "https://nl.jooble.org/desc/-1389870654893213952?ckey=power+platform&rgn=-1&pos=22&groupId=0&elckey=5629784861988228317&p=2&aq=8667426456949744623&cid=191&jobAge=203&brelb=10&bscr=767.0203&scr=767.0203",
-   "location": "Utrecht",
-   "country": "NL",
-   "posted_at": "2026-10-21T00:00:00Z",
-   "products": [
-    "Power Platform"
-   ],
-   "role": "Other",
-   "contract": "Unspecified",
-   "agency": false,
-   "direct": false,
-   "sources": [
-    "Jooble"
-   ],
-   "origins": [
-    "jooble:NL"
-   ],
-   "snippet": "...Als Mdr/Sr Power Platform Specialist bouw je de technische basis voor betrouwbare, veilige en beheersbare AI-agents en automatiseringen binnen Strukton. Je werkt voornamelijk met Copilot Studio en Power Automate, verbindt agents en workflows met databronnen en bestaande...",
-   "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-11-10T11:41:55Z",
-   "status": "closed",
-   "miss": {
-    "jooble:NL": 3
-   },
-   "closed_at": "2026-11-11T15:07:49Z"
   },
   {
    "id": "9ea9c5b1e56a",
@@ -15670,7 +16045,7 @@
    ],
    "snippet": "...Help our clients transform their finance processes with Dynamics 365 Finance Are you passionate about finance and technology? Do you want to work in a team of Microsoft professionals on innovative solutions for large companies in various industries? Do you have...",
    "first_seen": "2026-11-28T07:37:02Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15702,7 +16077,7 @@
    ],
    "snippet": "...Are you passionate about helping clients in the professional services industries implement their Microsoft Dynamics 365 platform solutions? We are seeking a skilled and experienced Dynamics 365 Professional Services Solution Architect to join our Belgian Business Applications...",
    "first_seen": "2026-11-28T07:37:02Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15732,7 +16107,7 @@
    ],
    "snippet": "...bedrijfsprocessen naar functionele PowerApps-applicaties. Met jouw kennis en expertise speel jij een belangrijke rol in hoe klanten het Power Platform moeten gebruiken. Daarnaast ben je verantwoordelijk voor het onderhouden en upgraden van bestaande PowerApps-oplossingen en het...",
    "first_seen": "2026-11-18T10:02:31Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -15796,7 +16171,7 @@
    ],
    "snippet": "...voor jou is? Neem contact met ons op! Dit bedrijf bouwt applicaties en koppelingen op basis van Low-code. Of eigenlijk, jij als Power Platform Consultant doet dit. Jij weet precies wat de klant nodig heeft, houdt de processen in de gaten en bedenkt oplossingen die je...",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -15826,7 +16201,7 @@
    ],
    "snippet": "Maak het verschil als Financieel Consultant bij 4PS Als Financieel Consultant binnen onze business unit Bouw ben jij de expert die klanten helpt hun financiële bedrijfsprocessen optimaal in te richten. Jij combineert jouw kennis van cijfers en processen met onze ERP-oplossing 4PS Construct, gebaseer",
    "first_seen": "2026-10-29T10:25:53Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:4psnl": 0
@@ -15890,7 +16265,7 @@
    ],
    "snippet": "Als Senior ben je eindverantwoordelijk voor de functionele strategie en architectuur binnen implementaties van Microsoft Dynamics 365. Je bent trusted advisor voor het directieniveau en vertaalt bedrijfsstrategie naar innovatieve, schaalbare oplossingen. Daarnaast speel...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15920,7 +16295,7 @@
    ],
    "snippet": "Bij Thryve bouwen we slimme Dynamics 365- oplossingen die organisaties helpen efficiënter te werken en zich voor te bereiden op de toekomst. We zijn geen typisch IT-consultancybedrijf. Samenwerking staat centraal in onze manier van werken en als developer maak je onderdeel...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -15950,7 +16325,7 @@
    ],
    "snippet": "We zijn op zoek naar een klantgerichte Functioneel Consultant met hands-on ervaring met Dynamics 365 Customer Engagement. Daarnaast: Je hebt ervaring met implementaties van Dynamics 365 Sales, Marketing, Customer Service, Contact Center en/of Field Service Je beschikt...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -16012,7 +16387,7 @@
    ],
    "snippet": "What will you do as a Architect at 4PS? As a Architect at 4PS, you will help define the technological direction and architecture of 4PS Construct. You will make key technical decisions, contribute to managing the product backlog with a focus on architectural enablers, and ensure that new features al",
    "first_seen": "2026-10-29T10:25:53Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:4psnl": 0
@@ -16175,7 +16550,7 @@
    ],
    "snippet": "Bij Dynamic People krijg je de kans om een echte impact te maken in een innovatieve, klantgerichte organisatie die de nieuwste technologie n inzet om de wereld van commodity traders te vereenvoudigen. Als Microsoft Solutions Partner bieden wij Dynamics 365, Power Platform en AI als krachtige oplossi",
    "first_seen": "2026-10-29T09:43:04Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 11,
@@ -16208,7 +16583,7 @@
    ],
    "snippet": "Bij Dynamic People krijg je de kans om een echte impact te maken in een innovatieve, klantgerichte organisatie die de nieuwste technologie n inzet om de wereld van commodity traders te vereenvoudigen. Als Microsoft Solutions Partner bieden wij Dynamics 365, Power Platform en AI als krachtige oplossi",
    "first_seen": "2026-10-29T09:43:04Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 11,
@@ -16245,7 +16620,7 @@
    "status": "open",
    "miss": {
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -16272,7 +16647,7 @@
    ],
    "snippet": "Do you want to shape the technical direction of mobile solutions used daily by professionals, within a team of experienced and highly skilled developers? Do you take ownership of complex applications, architectural decisions, and team development, and enjoy collaborating and sparring at a senior lev",
    "first_seen": "2026-10-29T10:25:53Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:4psnl": 0
@@ -16335,11 +16710,11 @@
    "snippet": "...Robert Half is op zoek naar Microsoft Power Platform Developer (M/V/X) - Regio Geel Onze klant is een innovatieve en discreet opererende organisatie die sterk inzet op digitale transformatie en procesoptimalisatie. Volgende taken behoren tot jouw pakket als Microsoft...",
    "first_seen": "2026-10-29T10:43:13Z",
    "last_seen": "2026-12-09T05:36:45Z",
-   "status": "open",
+   "status": "closed",
    "miss": {
-    "jooble:BE": 2
+    "jooble:BE": 3
    },
-   "closed_at": null,
+   "closed_at": "2026-12-11T18:00:23Z",
    "relisted": true
   },
   {
@@ -16366,7 +16741,7 @@
    ],
    "snippet": "... Power Platform Consultant Wil jij niet alleen Power Platform-oplossingen bouwen, maar ook klanten adviseren over hoe zij slimmer kunnen werken met data, automatisering en AI? Voor Trafix in Schiphol-Rijk zoeken we een Power Platform Consultant met 3 tot 5 jaar...",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -16398,7 +16773,7 @@
    ],
    "snippet": "...oplossingen. Samenwerking is essentieel, zowel binnen je eigen organisatie als met klanten. Je hebt ervaring met PowerApps en Microsoft 365 , en kennis van Python of R en SQL. Kortom, als PowerApps Consultant ben je een bruggenbouwer tussen technologie en bedrijfsprocessen...",
    "first_seen": "2026-10-29T10:45:36Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -16562,13 +16937,13 @@
    ],
    "snippet": "Bij DAS maken we juridische hulp toegankelijk voor iedereen. AI en Microsoft Copilot spelen daarin een steeds belangrijkere rol. Binnen het Power Platform benutten we deze technologie om slimme, schaalbare en veilige oplossingen te bouwen. Het Copilot/Power Platform Team is onderdeel van het Center ",
    "first_seen": "2026-10-29T09:43:04Z",
-   "last_seen": "2026-12-01T04:10:49Z",
-   "status": "closed",
+   "last_seen": "2026-12-11T18:00:23Z",
+   "status": "open",
    "miss": {
-    "adzuna": 7,
-    "jooble:NL": 3
+    "adzuna": 0,
+    "jooble:NL": 4
    },
-   "closed_at": "2026-12-04T10:13:47Z",
+   "closed_at": null,
    "relisted": true
   },
   {
@@ -16661,11 +17036,11 @@
    ],
    "snippet": "De afgelopen jaren hebben we op het gebied van automatisering en app-ontwikkeling mooie stappen gemaakt; van handmatige processen naar geautomatiseerde workflows, van losse applicaties naar geïntegreerde oplossingen. We bouwen voort op ons fundament en zetten slimme technologie en AI in waar het pro",
    "first_seen": "2026-10-29T09:43:04Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
-    "jooble:NL": 2
+    "jooble:NL": 0
    },
    "closed_at": null,
    "relisted": true
@@ -16694,7 +17069,7 @@
    ],
    "snippet": "...jij een creatieve programmeur die houdt van afwisseling en graag werkt voor klanten uit verschillende sectoren? Dan ben jij de Dynamics 365 Developer die we zoeken bij Dynamate Passendale! Wat ga je doen? Als Dynamics 365 Developer werk je samen met onze consultants...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -16724,7 +17099,7 @@
    ],
    "snippet": "...Ben jij een nieuwsgierige problem solver met een passie voor technologie én een talent voor klantcontact? Heb je interesse in Dynamics 365 Business Central? Dan hebben wij de perfecte uitdaging voor jou als Dynamics 365 Consultant bij Dynamate Passendale! Wat doe...",
    "first_seen": "2026-10-29T10:43:13Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:BE": 0
@@ -16785,7 +17160,7 @@
    ],
    "snippet": "...groep met zes gespecialiseerde IT-ondernemingen, bieden we een breed scala aan expertise aan onze partners. De functie: Als Power Platform Consultant binnen onze start-up bevind je je in een dynamische omgeving waarbij de klant altijd centraal staat. Je wordt onderdeel...",
    "first_seen": "2026-11-03T09:59:44Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -16846,7 +17221,7 @@
    ],
    "snippet": "What will you do? As a Cloud Platform Architect at 4PS, you will define and drive the strategic direction of our cloud platform and software delivery architecture. You will establish architectural standards, technology roadmaps, and best practices that ensure our platforms, infrastructure, integrati",
    "first_seen": "2026-10-29T10:25:53Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:4psnl": 0
@@ -16878,7 +17253,7 @@
    ],
    "snippet": "• • • • • • • • • • Functioneel Applicatiebeheerder Business Central Als Functioneel Applicatiebeheerder Business Central speel je een sleutelrol in de dagelijkse operatie van een snelgroeiende internationale retailer. Je werkt met het hart van onze organisatie: Microsoft Dynamics 365 Business Centr",
    "first_seen": "2026-12-03T19:56:31Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
@@ -17102,7 +17477,7 @@
    ],
    "snippet": "Voor mijn klant zoek ik een Power Platform Consultant die graag werkt aan praktische oplossingen die organisaties verder helpen. Deze organisatie is gespecialiseerd in Microsoft-technologie en ondersteunt bedrijven bij het verbeteren en automatiseren van hun processen....",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -17164,7 +17539,7 @@
    ],
    "snippet": "Voor mijn klant ben ik op zoek naar een Power Platform Developer die energie krijgt van slimme oplossingen en impact wil maken bij diverse opdrachtgevers. Deze organisatie is dé sparringpartner voor bedrijven die hun processen willen optimaliseren met behulp van Microsoft...",
    "first_seen": "2026-10-29T10:24:48Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "jooble:NL": 0
@@ -17196,7 +17571,7 @@
    ],
    "snippet": "Description Business Productivity AI Governance Resource As a Business Productivity AI Governance Resource within ETS, you enable the responsible adoption and governance of Microsoft Copilot, AI Builder, and AI-enabled Power Platform solutions across DLL. You help ensure these technologies are used ",
    "first_seen": "2026-10-29T09:43:04Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "adzuna": 0,
@@ -17229,7 +17604,7 @@
    ],
    "snippet": "Wat ga je doen? Wil je samen bouwen aan leuke projecten? Krijg je energie van het uitwerken van complexe vraagstukken en het adviseren van klanten in hun bedrijfsprocessen? Als senior Production consultant sleutel je in wisselende projectteams aan het ontwerp, de realisatie en implementatie van Micr",
    "first_seen": "2026-10-29T10:25:53Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -17259,7 +17634,7 @@
    ],
    "snippet": "Wil jij meewerken aan mobiele oplossingen die dagelijks door professionals worden gebruikt, in een team van ervaren en inhoudelijk sterke developers? Dan is deze rol als Mobile Apps Developer bij 4PS iets voor jou. Wie zijn wij? 4PS biedt een uitgebreid portfolio van ERP-oplossingen op basis van Mic",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:4psnl": 0
@@ -17289,7 +17664,7 @@
    ],
    "snippet": "Als Cloud Developer – Azure Integration Services bouw je moderne, schaalbare en veilige integratieoplossingen op het Microsoft Azure platform. Je werkt aan het ontsluiten en verbinden van bedrijfskritische applicaties via API’s, event‑gedreven integraties en geautomatiseerde workflows. Je combineert",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -17319,7 +17694,7 @@
    ],
    "snippet": "Senior Consultant Retail Hybrid · Consulting & Technology · Full time Veenendaal, Utrecht, Netherlands Description Jij hebt het! Dat waar wij niet zonder kunnen en onze klanten beter van worden. Jij bent in staat om in wisselende projectteams het beste uit elk team te halen en onmogelijke problemen ",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -17351,7 +17726,7 @@
    ],
    "snippet": "Stap aan boord Bij HSO geloven we dat technologie het verschil maakt. Als F&O Developer binnen onze UO & F&O-unit werk je aan slimme oplossingen in Microsoft Dynamics 365 Finance & Operations die echt impact hebben bij onze klanten. Sluit je aan bij ons team en draag bij aan uitdagende projecten die",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17384,7 +17759,7 @@
    ],
    "snippet": "Als Technical Architect ben je eindverantwoordelijk voor de technische architectuur op de korte en lange termijn in projecten en salestrajecten. Je beschrijft en ontwikkelt de technische architectuur inclusief bijkomende integraties. Naast het ontwerpen van migratiescenario’s, onderhoud je contact m",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17417,7 +17792,7 @@
    ],
    "snippet": "Als Solution Architect ben jij gedurende de klantreis het inhoudelijke geweten en help je organisaties hun doelstellingen te realiseren. Jij lost complexe business vraagstukken op door de juiste vertaling en inrichting te maken naar technologie. Sterker nog: met Dynamics 365 overtref je de verwachti",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17450,7 +17825,7 @@
    ],
    "snippet": "Digitale transformatie is pas echt succesvol wanneer strategie, technologie en mensen samenkomen. Als Senior Projectmanager bij HSO leid jij CRM-implementaties die organisaties helpen beter met hun klanten te werken. Je werkt met de nieuwste Microsoft Cloud-technologie en stuurt teams aan in uitdage",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17481,7 +17856,7 @@
    ],
    "snippet": "Als functioneel CRM consultant ben je verantwoordelijk voor het leveren van hoogwaardige consultancydiensten op het gebied van met name Dynamics 365 Marketing, Sales en Customer Service (CRM). Je speelt een cruciale rol bij het onderhouden en optimaliseren van bedrijfsprocessen, met een focus op het",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -17513,7 +17888,7 @@
    ],
    "snippet": "Als Dynamics 365 Field Service / Project Operations Consultant implementeer en optimaliseer je Field Service en/of Project Operations. Je analyseert bedrijfsprocessen, vertaalt deze naar oplossingen in Dynamics 365, en begeleidt de klant tijdens implementatie en training. Met jouw kennis en expertis",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17544,7 +17919,7 @@
    ],
    "snippet": "Als Field Service & Project Operations consultant ben je verantwoordelijk voor het leveren van hoogwaardige consultancydiensten op het gebied van met name Dynamics 365 Field Service & Project Operations. Je speelt een cruciale rol bij het onderhouden en optimaliseren van bedrijfsprocessen, met een f",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -17576,7 +17951,7 @@
    ],
    "snippet": "Ben jij als Senior Consultant D365 CE klaar om jouw carrière naar het volgende niveau te tillen bij HSO, één van de grootste Microsoft Gold Partners ter wereld? Sluit je aan bij ons CE team en maak het verschil! Join the journey Wat ga je doen? Als D365 CE Senior Consultant werk je aan uitdagende pr",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17607,7 +17982,7 @@
    ],
    "snippet": "Voor technische professionals die kiezen voor vakmanschap en echte verdieping Bij het Customization Center van 4PS creëren we maatwerkoplossingen die verder gaan dan standaardsoftware. We zoeken een ervaren Technisch Consultant die zelfstandig aan de slag gaat, zijn vak serieus neemt en technologie ",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:4psnl": 0
@@ -17637,7 +18012,7 @@
    ],
    "snippet": "Introductie Als Business Development Executive Bouw bij 4PS ben je verantwoordelijk voor het binnenhalen van nieuwe klanten binnen de Nederlandse bouwsector. Je richt je op middelgrote bouwbedrijven en begeleidt complexe ERP-salestrajecten van het eerste gesprek tot de handtekening. Je krijgt veel v",
    "first_seen": "2026-11-20T17:14:02Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:4psnl": 0
@@ -17667,7 +18042,7 @@
    ],
    "snippet": "Afgestudeerd? What’s next? Stap in bij het HSO Young Professional Program! Kickstart je IT-carrière ! Klaar voor de reis? Join the journey to explore! Start jouw carrière als Functioneel Consultant bij HSO en geef je toekomst een vliegende start op 1 maart 2027. In ons Young Professional Program ont",
    "first_seen": "2026-11-04T18:51:05Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -17699,7 +18074,7 @@
    ],
    "snippet": "Complexe projecten, volop mogelijkheden om te groeien en werken bij één van de top Microsoft system integrators van Nederland. Als Senior Project manager ben je verantwoordelijk voor de implementatie van Microsoft technologie en geef je leiding aan het projectteam van HSO. We bouwen steeds vaker opl",
    "first_seen": "2026-11-26T14:22:10Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17732,7 +18107,7 @@
    ],
    "snippet": "Als Solution Architect ben jij gedurende de klantreis het inhoudelijke geweten en help je organisaties hun doelstellingen te realiseren. Jij lost complexe business vraagstukken op door de juiste vertaling en inrichting te maken naar technologie. Sterker nog: met Dynamics 365 overtref je de verwachti",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17763,7 +18138,7 @@
    ],
    "snippet": "Ben jij de engineer die organisaties naar het volgende niveau tilt met de kracht van Microsoft Power Platform én AI? Join the journey! Wat ga je doen? Als AI Platform Engineer speel je een sleutelrol binnen het Microsoft Power Platform team van HSO: een snelgroeiende afdeling met een ondernemende mi",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -17797,12 +18172,12 @@
    ],
    "snippet": "Rol introductie Jij hebt het! Dat waar wij niet zonder kunnen en onze klanten beter van worden. Jij bent in staat om in wisselende projectteams het beste uit elk team te halen en onmogelijke problemen om te zetten in mogelijkheden. Als Solution Architect ben je functioneel verantwoordelijk voor een ",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -17833,11 +18208,11 @@
    ],
    "snippet": "Digitale transformatie is pas echt succesvol wanneer strategie, technologie en mensen samenkomen. Als Senior Projectmanager bij HSO leid jij CRM-implementaties die organisaties helpen beter met hun klanten te werken. Je werkt met de nieuwste Microsoft Cloud-technologie en stuurt teams aan in uitdage",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
-    "jooble:NL": 6,
+    "jooble:NL": 7,
     "adzuna": 0
    }
   },
@@ -17867,7 +18242,7 @@
    ],
    "snippet": "Als Team Lead & Technical Architect – Power Platform CE ben je verantwoordelijk voor het CE Architecten domein. Je combineert leiderschap met inhoudelijke technische verantwoordelijkheid en geeft leiding aan een team van Power Platform-specialisten, waaronder ontwikkelaars, consultants en architects",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -17902,12 +18277,12 @@
    ],
    "snippet": "Als Technical Architect ben je eindverantwoordelijk voor de technische architectuur op de korte en lange termijn in projecten en salestrajecten. Je beschrijft en ontwikkelt de technische architectuur inclusief bijkomende integraties. Naast het ontwerpen van migratiescenario’s, onderhoud je contact m",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -17938,12 +18313,12 @@
    ],
    "snippet": "Join us as a Senior Dynamics 365 Power Platform Developer! As a Senior Dynamics 365 Power Platform Developer, you'll chart your own career and personal growth path with the backing of our organization. Collaborating closely with clients, you'll make a tangible impact while immersing yourself in the ",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -17972,7 +18347,7 @@
    ],
    "snippet": "Supply chain begrijpen. Processen doorgronden. Technologie inzetten om ze slimmer te maken. Een goede Logistics Consultant kent Dynamics 365. Een uitstekende Logistics Consultant begrijpt vooral hoe goederen, informatie en beslissingen door een organisatie bewegen. Hoe zorg je dat voorraad beschikba",
    "first_seen": "2026-11-12T19:50:32Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -18005,7 +18380,7 @@
    ],
    "snippet": "Ben jij als Senior Consultant D365 CE klaar om jouw carrière naar het volgende niveau te tillen bij HSO, één van de grootste Microsoft Gold Partners ter wereld? Sluit je aan bij ons CE team en maak het verschil! Join the journey Wat ga je doen? Als D365 CE Senior Consultant werk je aan uitdagende pr",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -18036,7 +18411,7 @@
    ],
    "snippet": "Als Pre Sales Consultant binnen het Business Applications-team van HSO ben jij de verbindende schakel tussen business, Microsoft Dynamics 365 en sales. Je helpt klanten en prospects om complexe bedrijfsvraagstukken te vertalen naar concrete, toekomstbestendige Microsoft-oplossingen. Daarbij kijk je ",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -18066,7 +18441,7 @@
    ],
    "snippet": "Als functioneel CRM consultant ben je verantwoordelijk voor het leveren van hoogwaardige consultancydiensten op het gebied van met name Dynamics 365 Marketing, Sales en Customer Service (CRM). Je speelt een cruciale rol bij het onderhouden en optimaliseren van bedrijfsprocessen, met een focus op het",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -18096,7 +18471,7 @@
    ],
    "snippet": "Als functioneel CRM consultant ben je verantwoordelijk voor het leveren van hoogwaardige consultancydiensten op het gebied van met name Dynamics 365 Marketing, Sales en Customer Service (CRM). Je speelt een cruciale rol bij het onderhouden en optimaliseren van bedrijfsprocessen, met een focus op het",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -18130,12 +18505,12 @@
    ],
    "snippet": "Als Dynamics 365 Field Service / Project Operations Consultant implementeer en optimaliseer je Field Service en/of Project Operations. Je analyseert bedrijfsprocessen, vertaalt deze naar oplossingen in Dynamics 365, en begeleidt de klant tijdens implementatie en training. Met jouw kennis en expertis",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
     "adzuna": 0,
-    "jooble:NL": 16
+    "jooble:NL": 17
    }
   },
   {
@@ -18162,7 +18537,7 @@
    ],
    "snippet": "Als Field Service & Project Operations consultant ben je verantwoordelijk voor het leveren van hoogwaardige consultancydiensten op het gebied van met name Dynamics 365 Field Service & Project Operations. Je speelt een cruciale rol bij het onderhouden en optimaliseren van bedrijfsprocessen, met een f",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -18192,7 +18567,7 @@
    ],
    "snippet": "Wat ga je doen? Als Lead Business Consultant bij HSO, word je verantwoordelijk voor het adviseren van klanten over verbeteringen en optimalisaties van hun bedrijfsprocessen met behulp van Microsoft technologieën. Je speelt een cruciale rol in het verhogen van klanttevredenheid en zakelijke groei doo",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0
@@ -18224,7 +18599,7 @@
    ],
    "snippet": "Finance begrijpen. Processen doorgronden. Technologie inzetten om ze slimmer te maken. Een goede Finance Consultant kent Dynamics 365. Een uitstekende Finance Consultant begrijpt vooral wat er áchter de cijfers gebeurt. Waarom duurt een maandafsluiting te lang? Hoe richt je Finance zo in dat een org",
    "first_seen": "2026-11-12T19:50:32Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:greenhouse:hsogroupbv": 0,
@@ -18259,7 +18634,7 @@
    ],
    "snippet": "...van het bouwen van slimme, toekomstbestendige applicaties? Dan hebben wij een mooie uitdaging voor jou. Bij E-mergo werk je als Power Platform Developer aan innovatieve oplossingen binnen het Microsoft Power Platform. Je helpt klanten bij hun digitale transformatie en...",
    "first_seen": "2026-10-29T10:28:43Z",
-   "last_seen": "2026-12-11T01:58:41Z",
+   "last_seen": "2026-12-11T18:00:23Z",
    "status": "open",
    "miss": {
     "ats:recruitee:emergo": 0,
@@ -18270,8 +18645,8 @@
  ],
  "stale_after_days": 3,
  "diagnostics": {
-  "at": "2026-12-11T01:58:41Z",
-  "raw_fetched": 412,
+  "at": "2026-12-11T18:00:23Z",
+  "raw_fetched": 258,
   "swept": [
    "ats:greenhouse:4psnl",
    "ats:greenhouse:hsogroupbv",
@@ -18292,173 +18667,89 @@
    {
     "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
     "query": "dynamics 365",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/2",
-    "query": "dynamics 365",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/3",
-    "query": "dynamics 365",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/4",
-    "query": "dynamics 365",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/5",
-    "query": "dynamics 365",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/6",
-    "query": "dynamics 365",
-    "status": 200,
-    "results": 4,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
     "query": "d365",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/2",
-    "query": "d365",
-    "status": 200,
-    "results": 11,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
     "query": "business central",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/2",
-    "query": "business central",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/3",
-    "query": "business central",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/4",
-    "query": "business central",
-    "status": 200,
-    "results": 35,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
     "query": "dynamics crm",
     "status": 200,
-    "results": 18,
+    "results": 28,
     "note": ""
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
     "query": "power platform",
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
+   },
+   {
+    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
+    "query": "dynamics nav",
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
+   },
+   {
+    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
+    "query": "dynamics ax",
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
+   },
+   {
+    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
+    "query": "power apps",
     "status": 200,
     "results": 50,
     "note": ""
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/nl/search/2",
-    "query": "power platform",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/3",
-    "query": "power platform",
-    "status": 200,
-    "results": 12,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
-    "query": "dynamics nav",
-    "status": 200,
-    "results": 15,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
-    "query": "dynamics ax",
-    "status": 200,
-    "results": 26,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
     "query": "power apps",
-    "status": 200,
-    "results": 40,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/nl/search/1",
     "query": "dataverse",
-    "status": 200,
-    "results": 19,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
     "query": "dynamics 365",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/be/search/2",
-    "query": "dynamics 365",
-    "status": 200,
-    "results": 24,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
     "query": "d365",
-    "status": 200,
-    "results": 15,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
-    "query": "business central",
-    "status": 200,
-    "results": 50,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/be/search/2",
     "query": "business central",
     "status": 503,
     "results": null,
@@ -18468,43 +18759,43 @@
     "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
     "query": "dynamics crm",
     "status": 200,
-    "results": 2,
+    "results": 1,
     "note": ""
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
     "query": "power platform",
-    "status": 200,
-    "results": 33,
-    "note": ""
-   },
-   {
-    "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
-    "query": "dynamics nav",
     "status": 503,
     "results": null,
     "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
-    "query": "dynamics ax",
+    "query": "dynamics nav",
     "status": 200,
-    "results": 4,
+    "results": 1,
     "note": ""
+   },
+   {
+    "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
+    "query": "dynamics ax",
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
     "query": "power apps",
-    "status": 200,
-    "results": 26,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://api.adzuna.com/v1/api/jobs/be/search/1",
     "query": "dataverse",
-    "status": 200,
-    "results": 10,
-    "note": ""
+    "status": 503,
+    "results": null,
+    "note": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n     "
    },
    {
     "url": "https://nl.jooble.org/api/KEY",
@@ -19147,7 +19438,7 @@
     "url": "https://boards-api.greenhouse.io/v1/boards/hsogroupbv/jobs",
     "query": "",
     "status": 200,
-    "results": 156,
+    "results": 154,
     "note": ""
    },
    {
@@ -19175,7 +19466,7 @@
     "url": "https://conclusion.recruitee.com/api/offers/",
     "query": "",
     "status": 200,
-    "results": 133,
+    "results": 132,
     "note": ""
    },
    {
@@ -19196,7 +19487,7 @@
     "url": "https://bakertilly.recruitee.com/api/offers/",
     "query": "",
     "status": 200,
-    "results": 130,
+    "results": 129,
     "note": ""
    },
    {
@@ -19230,31 +19521,31 @@
   ],
   "rejected": {
    "not D365": {
-    "count": 10216,
+    "count": 9520,
     "samples": [
-     "Magazijnmedewerker",
-     "Productieplanner - €48.000 - €60.000 Per Jaar",
-     "Hr Medewerker - €2.974 - €4.642 Per Maand - Deeltijd",
-     "Customer Service Medewerker - €2.800 - €4.000 Per Maand",
-     "Hoofd Magazijn Warehouse - €3.500 - €4.500 Per Maand"
+     "Functioneel Consultant MS Dynamics",
+     "Functioneel Consultant Ms Dynamics - €4.101 - €6.647 Per Maand",
+     "Microsoft AI Consultant",
+     "Head of Sales – Brazil",
+     "Microsoft AI Consultant"
     ]
    },
    "internship / student": {
-    "count": 22,
+    "count": 6,
     "samples": [
-     "Afstudeerstage AI in Dynamics365 Customer Engagement",
-     "Afstudeerstage AI in Dynamics365 Customer Engagement",
      "Stagiair Digitalisering & Power Platform",
-     "Stagiair Digitalisering & Power Platform",
-     "Afstudeerstage AI in Dynamics365 Customer Engagement"
+     "Graduation Internship in ERP Functional Consulting: AI Powered Dynamics 365 ERP",
+     "Graduation Internship in Customer Engagement: AI Powered Power Platform Solution Governance",
+     "Graduation Internship in Customer Engagement: AI Powered Power Platform Solution Governance",
+     "Graduation Internship in ERP Functional Consulting: AI Powered Dynamics 365 ERP"
     ]
    },
    "country None": {
-    "count": 80,
+    "count": 79,
     "samples": [
      "CONSULTANT(E) TECHNI-FONCTIONNEL(LE) - MS Dynamics 365 Business Central & Navision (H/F) (Province de Luxembourg)",
-     "Senior Business Analyst - Microsoft 365, SharePoint & Power Platform (Province de Luxembourg)",
      "Senior Power Platform Entwickler (m/w/d) - Luxembourg (Province de Luxembourg)",
+     "Senior Business Analyst - Microsoft 365, SharePoint & Power Platform (Province de Luxembourg)",
      "Azure Integration Developer (Contract) (North Macedonia)",
      "Cloud Solution Architect (United Kingdom)"
     ]
@@ -19267,23 +19558,23 @@
    }
   },
   "jooble_totals": {
-   "NL dynamics 365": 3559,
+   "NL dynamics 365": 3657,
    "NL d365": 25,
-   "NL business central": 2816,
-   "NL power platform": 7311,
-   "NL dynamics crm": 2812,
-   "BE dynamics 365": 7974,
-   "BE d365": 91410,
-   "BE business central": 7601,
-   "BE power platform": 3389,
-   "BE dynamics crm": 8173
+   "NL business central": 2855,
+   "NL power platform": 7294,
+   "NL dynamics crm": 2877,
+   "BE dynamics 365": 8050,
+   "BE d365": 90587,
+   "BE business central": 7734,
+   "BE power platform": 3422,
+   "BE dynamics crm": 8192
   }
  },
  "api_usage": {
   "month": "2026-12",
-  "month_calls": 449,
+  "month_calls": 468,
   "day": "2026-12-11",
-  "day_calls": 31
+  "day_calls": 50
  },
  "close_after_missed_sweeps": 2
 }
